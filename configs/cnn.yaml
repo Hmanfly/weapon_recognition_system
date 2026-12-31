@@ -1,0 +1,11 @@
+variant: both
+seed: 2026
+threads: 4
+feature_workers: 4
+batch_size: 32
+accumulation: 1
+epochs: 50
+patience: 10
+learning_rate: 0.002
+latency_samples: 30
+amp: false

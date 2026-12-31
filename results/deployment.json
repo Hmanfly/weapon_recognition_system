@@ -1,0 +1,7 @@
+{
+  "default": "beats_optimized",
+  "best_validation": "beats_optimized",
+  "rule": "候选模型的验证集 Macro F1 距最佳值不超过 0.02，CPU 中位延迟距候选最短值不超过 5%。满足条件时优先选择部署文件更小的模型。",
+  "benchmark": "固定随机种子从验证集选样，4 个 PyTorch CPU 线程，已解码波形到分类分数，预热后单条推理。",
+  "test_used_for_selection": false
+}

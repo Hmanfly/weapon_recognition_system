@@ -1,0 +1,16 @@
+{
+  "seed": 2026,
+  "target_validation_fraction_of_official_train": 0.2,
+  "official_test": "gun_sound_test",
+  "stratified_by": "label",
+  "recording_group_field": null,
+  "fingerprints_audited": [
+    "file_sha256",
+    "pcm_sha256"
+  ],
+  "retained_counts": {
+    "train": 1055,
+    "val": 262,
+    "test": 878
+  }
+}

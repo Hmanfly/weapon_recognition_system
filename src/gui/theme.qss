@@ -1,0 +1,81 @@
+QMainWindow, QDialog, QWidget#canvas, QStackedWidget { background: $canvas; color: $ink; }
+QWidget { color: $ink; font-size: 14px; }
+QLabel { background: transparent; }
+QFrame#rail { background: $rail; border: none; }
+QFrame#card { background: $surface; border: 1px solid $rule; border-radius: ${radius}px; }
+QFrame#plot { background: $plot; border: 1px solid $grid; border-radius: ${radius}px; }
+QFrame#plot QLabel { color: $axis; }
+QLabel#brand { color: $railInk; font-size: 22px; font-weight: 750; }
+QLabel#wordmark { color: $railDim; font-size: 10px; font-weight: 700; }
+QLabel#railLabel { color: $railDim; font-size: 12px; font-weight: 600; }
+QLabel#identity { color: $railInk; font-weight: 650; }
+QLabel#eyebrow { color: $muted; font-size: 13px; font-weight: 600; }
+QLabel#title { color: $ink; font-family: $heading; font-size: 31px; font-weight: 750; }
+QLabel#heroTitle { color: $artInk; font-family: $heading; font-size: 38px; font-weight: 750; }
+QLabel#heroHint { color: $artDim; font-size: 14px; }
+QLabel#section { color: $ink; font-size: 16px; font-weight: 700; }
+QLabel#metric { color: $primary; font-size: 34px; font-weight: 750; }
+QLabel#muted { color: $muted; }
+QLabel#filePath { color: $primary; font-weight: 650; }
+QLabel#status { color: $good; }
+QLabel#error { color: $bad; }
+QPushButton { background: $surface; color: $ink; border: 1px solid $rule; border-radius: ${corner}px; padding: 8px 14px; font-weight: 600; }
+QPushButton:hover { background: $head; border-color: $focus; }
+QPushButton:pressed { background: $selected; }
+QPushButton#primary { background: $primary; color: $onPrimary; border-color: $primary; }
+QPushButton#primary:hover { background: $primaryHover; }
+QPushButton#heroAction { background: $loginButton; color: $loginText; border-color: $loginButton; padding: 9px 19px; }
+QPushButton#heroAction:hover { border-color: $artInk; }
+QPushButton:disabled, QPushButton#primary:disabled { background: $head; color: $muted; border-color: $rule; }
+QPushButton#nav, QPushButton#railAction { text-align: left; background: transparent; color: $railInk; border: 1px solid transparent; padding: 8px 11px; }
+QPushButton#nav:hover, QPushButton#railAction:hover { background: $railHi; }
+QPushButton#nav:checked { background: $railActive; border-color: $railActive; }
+QPushButton#railAction { font-size: 13px; }
+QPushButton:focus, QPushButton#nav:focus, QPushButton#railAction:focus, QLineEdit:focus, QComboBox:focus { border-color: $focus; }
+QLineEdit, QComboBox { background: $surface; color: $ink; border: 1px solid $rule; border-radius: ${corner}px; padding: 7px 10px; min-height: 20px; selection-background-color: $primary; selection-color: $onPrimary; }
+QLineEdit:disabled, QComboBox:disabled { background: $alt; color: $muted; }
+QComboBox { min-width: 96px; padding-right: 23px; }
+QComboBox::drop-down { subcontrol-origin: border; subcontrol-position: center right; width: 24px; border: none; }
+QComboBox::down-arrow { image: none; }
+QComboBox QAbstractItemView { background: $surface; color: $ink; selection-background-color: $selected; selection-color: $ink; }
+QTableWidget { background: $surface; alternate-background-color: $alt; border: 1px solid $rule; border-radius: ${corner}px; gridline-color: transparent; selection-background-color: $selected; selection-color: $ink; }
+QTableWidget:focus { border-color: $focus; }
+QHeaderView, QHeaderView::section { background: $head; border: none; }
+QScrollArea, QScrollArea > QWidget > QWidget { background: $canvas; border: none; }
+QScrollBar:vertical { width: 8px; background: transparent; }
+QScrollBar:horizontal { height: 8px; background: transparent; }
+QScrollBar::handle { background: $muted; border-radius: 4px; min-height: 26px; min-width: 26px; }
+QScrollBar::add-line, QScrollBar::sub-line { height: 0; width: 0; }
+QStatusBar { background: $canvas; color: $muted; }
+QToolTip { background: $rail; color: $railInk; padding: 4px; border: 1px solid $railHi; }
+QFrame#plot QLabel#plotValue { color: $axis; font-size: 12px; }
+QPushButton#commandLaunch, QComboBox#railSkin { background: $railHi; border: 1px solid $railActive; color: $railInk; text-align: left; padding: 6px 10px; font-size: 13px; }
+QPushButton#commandLaunch:hover { background: $railActive; }
+QAbstractItemView#railSkinPopup { background: $rail; color: $railInk; border: 1px solid $railActive; selection-background-color: $railActive; selection-color: $railInk; }
+QAbstractItemView#railSkinPopup::item { color: $railInk; background: $rail; padding: 6px 9px; }
+QAbstractItemView#railSkinPopup::item:hover { color: $railInk; background: $railHi; }
+QListWidget#commands { background: $surface; color: $ink; border: 1px solid $rule; border-radius: ${corner}px; }
+QListWidget#commands::item { padding: 6px 9px; }
+QListWidget#commands::item:selected { background: $selected; color: $ink; }
+QPushButton#plotTab { background: transparent; color: $axis; border: 1px solid $grid; padding: 3px 8px; font-size: 12px; }
+QPushButton#plotTab:checked { background: $fft; color: $plot; border-color: $fft; }
+QStackedWidget#frequencyStack { background: transparent; }
+QComboBox#playRate { min-width: 48px; }
+
+QFrame#loginPane { background: $pane; border: none; }
+QLabel#coverBrand { color: $artInk; font-family: $heading; font-size: 15px; font-weight: 700; }
+QLabel#coverTitle { color: $artInk; font-family: $heading; font-size: 56px; font-weight: 750; }
+QLabel#coverCaption { color: $artDim; font-size: 14px; }
+QLabel#skinLabel { color: $artInk; font-size: 13px; font-weight: 650; }
+QPushButton#swatch { background: $pane; color: $paneInk; border: 1px solid $entryRule; border-radius: ${corner}px; font-size: 13px; padding: 6px 9px; }
+QPushButton#swatch:checked { background: $loginButton; border-color: $loginButton; color: $loginText; }
+QPushButton#swatch:focus, QPushButton#swatch:hover { border-color: $hot; }
+QLabel#loginTitle { color: $paneInk; font-family: $heading; font-size: 34px; font-weight: 750; }
+QLabel#loginHint, QLabel#loginField { color: $paneDim; }
+QLabel#loginField { font-weight: 650; }
+QFrame#loginPane QLineEdit { background: $entry; color: $paneInk; border: 1px solid $entryRule; padding: 11px 12px; }
+QFrame#loginPane QLineEdit:focus { border: 1px solid $loginButton; }
+QPushButton#loginSubmit { background: $loginButton; color: $loginText; border: 1px solid $loginButton; padding: 11px; }
+QPushButton#loginRegister { background: $pane; color: $paneInk; border: 1px solid $entryRule; padding: 10px; }
+QPushButton#loginSubmit:hover, QPushButton#loginRegister:hover, QPushButton#loginSubmit:focus, QPushButton#loginRegister:focus { border: 2px solid $focus; }
+QLabel#loginError { color: $paneInk; }

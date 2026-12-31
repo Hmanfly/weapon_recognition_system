@@ -1,0 +1,22 @@
+mono: equal_channel_average
+sample_rate: 16000
+resampling: scipy.signal.resample_poly
+traditional:
+  duration: full_clip
+  normalize_amplitude: false
+  frame_samples: 400
+  hop_samples: 160
+  fft_samples: 512
+  fft_window: hann
+  spectral_rolloff_fraction: 0.85
+  mel_bands: 64
+  mfcc_coefficients: 13
+  summaries: [mean, std]
+cnn:
+  clip_seconds: 3
+  length_handling: maximum_energy_window_or_right_zero_pad
+  log_mel_range_db: [-85, 5]
+  layout: [mel_bands, frames]
+  shape: [64, 298]
+beats:
+  preprocessing: official_fbank_and_checkpoint_configuration

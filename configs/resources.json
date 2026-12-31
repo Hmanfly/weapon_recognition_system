@@ -1,0 +1,45 @@
+{
+  "repository": "Hmanfly/weapon_recognition_system",
+  "tag": "v1.0.0",
+  "assets": {
+    "BEATs_iter3_plus_AS2M.pt": {
+      "sha256": "d43cbfad4d7b56381c061d7a24774f908d4d94c72961f6eb1d9090ff18cd8d34",
+      "bytes": 361499833,
+      "path": "models/beats/BEATs_iter3_plus_AS2M.pt"
+    },
+    "beats_full.pth": {
+      "sha256": "ced7df13708e76cbd2c17415e0dd31ce0a88c42d4d5246fd22385196e88e0b57",
+      "bytes": 362125311,
+      "path": "models/beats/beats_full.pth"
+    },
+    "beats_optimized.pth": {
+      "sha256": "e4a7a9082d704205ccfd578a979000dfa7bbd5125989f67a13f9a0643eb1579c",
+      "bytes": 361967253,
+      "path": "models/beats/beats_optimized.pth"
+    },
+    "models.zip": {
+      "sha256": "57a1bb950b4f9d61de35a3b0360acda148d99037f715c8617b6270bfaf30460f",
+      "bytes": 33633097,
+      "files": {
+        "models/beats/beats_frozen.pth": "b59425daa57c981beccb66f7039b6672f60499b2084ad049a5568a5a8198b11a",
+        "models/beats/beats_partial.pth": "fe11cf07de562d44a5ade7b9c22e36d38e05cef1d7f3d92f769053d1752dd360",
+        "models/beats/selected.json": "cf864d62f3212be63e9e40756912bae8b1f8fd243f36b437af3f2a721fca951a",
+        "models/cnn/cnn_augment.pth": "90f6afb3a10cf5f62fa49be6fc050ffbf2eae363d04a79706ee7c3936b1cda02",
+        "models/cnn/cnn_best.pth": "90f6afb3a10cf5f62fa49be6fc050ffbf2eae363d04a79706ee7c3936b1cda02",
+        "models/cnn/cnn_noaugment.pth": "cd65e4b5d573f21e79f8b98d6afead04b5f29b47e0ae9eac118fa25fcd657e02",
+        "models/cnn/selected.json": "a4ee6563a963698bde8eb78330da4926305731cda6e5bb9908c9493ce8375afe",
+        "models/distance/distance.joblib": "b31626ff72020a4e1479a6e7c5b99e79922a44fa864c47bcd5e80c930bb03d48",
+        "models/traditional/knn.joblib": "95d4e8fb93a5c8ef24150105bac04fc1fc1e06f78497a8956fb98917fb1a0629",
+        "models/traditional/knn_basic.joblib": "2afcfcea03e17f11015ea879123640aa2879325f49233b9aa97217370c357c94",
+        "models/traditional/knn_enhanced.joblib": "95d4e8fb93a5c8ef24150105bac04fc1fc1e06f78497a8956fb98917fb1a0629",
+        "models/traditional/svm.joblib": "7dd2edc2d6fdf66f408ed430568e9d0f747e681c0692dbeae1976a5e07a9c6b2",
+        "models/traditional/svm_basic.joblib": "5a69026f451df00c23eef02ed7d7becc0a2bbd385d742bc8b7d746c5304d9d02",
+        "models/traditional/svm_enhanced.joblib": "7dd2edc2d6fdf66f408ed430568e9d0f747e681c0692dbeae1976a5e07a9c6b2"
+      }
+    },
+    "recordings.zip": {
+      "sha256": "315f876c1208c9dade2a12c67c7c202aaaee4aaf992cd517648645f45a6aac9a",
+      "bytes": 506772310
+    }
+  }
+}

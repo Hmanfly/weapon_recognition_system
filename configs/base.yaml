@@ -1,0 +1,14 @@
+project: PUBG 武器管理与声音识别
+seed: 2026
+mode: supplied_course_game_audio
+assets:
+  audio: 原始音频文件
+  weapons: Arms.xlsx
+  splits: data/splits
+training:
+  max_gpus: 1
+  cpu_threads: 4
+  model_selection_metric: validation_macro_f1
+evaluation:
+  retrieval_k: 5
+  model_ids: [knn, svm, cnn, beats, beats_partial, beats_full]
